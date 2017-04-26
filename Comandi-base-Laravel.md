@@ -112,4 +112,9 @@ class Book extends Model
     	return $this->belongsToMany('Biblios\User')->withTimestamps();
     }
 } 
+```  
+* **Importazione CSS nelle view di Blade (i css vanno in public/css)**
+
+```php
+{{ Html::style('css/prova.css') }}
 ```
