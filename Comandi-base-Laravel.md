@@ -122,4 +122,34 @@ class Book extends Model
 
 ```php
 {{ Html::link('form', 'Inserisci nuovo articolo')}}
+```  
+
+* **Esempio di view Blade con controlli**
+
+```php
+@extends('layouts.masterLayout')
+
+@section('title', 'Mostra Risultati')
+@section('content')
+    <div id="stamparisultati">
+
+        @foreach($articolo as $key => $value)
+            <h3>{{ $value -> titolo }}</h3>
+            <p>
+                Testo Articolo = {{ $value -> testo }}<br/>
+                Categoria =
+                @if ($value -> categoria == 0)
+                    Sport
+                @elseif ($value -> categoria == 1)
+                    Attualità
+                @elseif ($value -> categoria == 2)
+                    Politica
+                @endif
+            </p><br/>
+        @endforeach
+
+    </div>
+    <br><br>
+    {{ Html::link('form', 'Inserisci nuovo articolo')}}
+@endsection
 ```
