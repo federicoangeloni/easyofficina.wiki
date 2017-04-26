@@ -117,4 +117,9 @@ class Book extends Model
 
 ```php
 {{ Html::style('css/prova.css') }}
+```  
+* **Anchor nelle view di Blade**
+
+```php
+{{ Html::link('form', 'Inserisci nuovo articolo')}}
 ```
