@@ -1,0 +1,4 @@
+- Dalla root del progetto: _composer require barryvdh/laravel-ide-helper_  
+- Poi _composer update_  
+- Poi va aggiunto `Barryvdh\LaravelIdeHelper\IdeHelperServiceProvider::class,` in _config/app.php_
+- Per ultimo dalla root del progetto _php artisan ide-helper:generate_
