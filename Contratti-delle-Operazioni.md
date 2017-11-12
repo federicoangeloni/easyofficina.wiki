@@ -82,7 +82,7 @@
 
 **Postcondizioni:**  è stato restiuito in output il codice dell'item se presente
               
-# C07: aggiungiItem
+## C07: aggiungiItem
 
 **Operazione** aggiungiItem(codiceItem,quantita)
 
@@ -127,7 +127,7 @@
                 * l'attributo i.completato è diventato true
 
 
-# C10: effettuaPagamento
+## C10: effettuaPagamento
 
 **Operazione** effettuaPagamento(codiceIntervento)
 
