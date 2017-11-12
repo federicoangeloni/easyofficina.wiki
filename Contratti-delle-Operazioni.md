@@ -15,7 +15,7 @@
                 qualora i filtri di ricerca siano meno restrittivi
 
 
-## C01: ricercaVeicolo
+## C02: ricercaVeicolo
 
 **Operazione** ricercaVeicolo(filtriRicerca)
 
@@ -29,7 +29,7 @@
                 qualora i filtri di ricerca siano meno restrittivi
 
 
-## C02: nuovoIntervento
+## C03: nuovoIntervento
 
 **Operazione** nuovoIntervento(codVeicolo)
 
@@ -44,7 +44,7 @@
               * Gli attributi di i sono stati inizializzati (modifica di attributi)
    
              
-## C03:nuovoCliente
+## C04:nuovoCliente
 
 **Operazione** NuovoCliente(Dati del Cliente)
 
@@ -57,7 +57,7 @@
               * L'Istanza  c di Cliente è stata creata (creazione di istanza)
 
                      
-## C04:nuovoVeicolo
+## C05:nuovoVeicolo
 
 **Operazione** NuovoVeicolo(codiceCliente)
 
@@ -72,7 +72,7 @@
 #**DA VEDERE DOPO**
 
         
-## C02: ricercaItem
+## C06: ricercaItem
 
 **Operazione** ricercaItem(filtriDiRicerca)
 
@@ -82,7 +82,7 @@
 
 **Postcondizioni:**  è stato restiuito in output il codice dell'item se presente
               
-# C03: aggiungiItem
+# C07: aggiungiItem
 
 **Operazione** aggiungiItem(codiceItem,quantita)
 
@@ -101,7 +101,7 @@
               * viene aggiornato l'attributo i.ammontare 
               * viene aggiornata la quantità  in magazzino di item relativi a codiceItem (attributo modificato)
 
-## C01: ricercaIntervento
+## C08: ricercaIntervento
 
 **Operazione** ricercaIntervento(filtriRicerca)
 
@@ -111,7 +111,7 @@
 
 **Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
 
-# C04: fineIntervento
+## C09: fineIntervento
 
 **Operazione** fineIntervento()
 
@@ -127,7 +127,7 @@
                 * l'attributo i.completato è diventato true
 
 
-# C06: effettuaPagamento
+# C10: effettuaPagamento
 
 **Operazione** effettuaPagamento(codiceIntervento)
 
