@@ -1,9 +1,9 @@
-#**CASO D'USO AVVIA_INTERVENTO**
+# CASO D'USO AVVIA_INTERVENTO
 
 
 ## C01: ricercaCliente
 
-**Operazione** ricercaCliente(filtriRicerca)
+**Operazione** searchCustomers(filters)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
