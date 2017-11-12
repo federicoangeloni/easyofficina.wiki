@@ -59,7 +59,7 @@
                      
 ## C04:nuovoVeicolo
 
-**Operazione** NuovoVeicolo(Dati Del Veicolo, codiceCliente)
+**Operazione** NuovoVeicolo(codiceCliente)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
