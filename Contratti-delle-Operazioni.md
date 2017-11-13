@@ -127,9 +127,9 @@
                 * l'attributo i.completato è diventato true
 
 
-## C10: effettuaPagamento
+## C10: makePayment
 
-**Operazione** effettuaPagamento(codiceIntervento)
+**Operazione** makePayment(jobId)
 
 **Riferimenti** casi d'uso: Gestione Pagamento
 
