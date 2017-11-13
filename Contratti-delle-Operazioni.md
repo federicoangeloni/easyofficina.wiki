@@ -1,7 +1,7 @@
 # CASO D'USO AVVIA_INTERVENTO
 
 
-## C01: ricercaCliente
+## C01: searchCustomers
 
 **Operazione** searchCustomers(filters)
 
@@ -15,9 +15,9 @@
                 qualora i filtri di ricerca siano meno restrittivi
 
 
-## C02: ricercaVeicolo
+## C02: searchVehicle
 
-**Operazione** ricercaVeicolo(filtriRicerca)
+**Operazione** searchVehicle(filters)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
@@ -29,9 +29,9 @@
                 qualora i filtri di ricerca siano meno restrittivi
 
 
-## C03: nuovoIntervento
+## C03: newJob
 
-**Operazione** nuovoIntervento(codVeicolo)
+**Operazione** newJob(vehicleId)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
@@ -44,9 +44,9 @@
               * Gli attributi di i sono stati inizializzati (modifica di attributi)
    
              
-## C04:nuovoCliente
+## C04:addCustomer
 
-**Operazione** NuovoCliente(Dati del Cliente)
+**Operazione** addCustomer()
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
