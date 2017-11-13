@@ -46,7 +46,7 @@
              
 ## C04:addCustomer
 
-**Operazione** addCustomer()
+**Operazione** addCustomer(Customer Data)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
@@ -57,9 +57,9 @@
               * L'Istanza  c di Cliente è stata creata (creazione di istanza)
 
                      
-## C05:nuovoVeicolo
+## C05:newVehicle
 
-**Operazione** NuovoVeicolo(codiceCliente)
+**Operazione** newVehichle(ownerId)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
@@ -72,9 +72,9 @@
 #**DA VEDERE DOPO**
 
         
-## C06: ricercaItem
+## C06: findItem
 
-**Operazione** ricercaItem(filtriDiRicerca)
+**Operazione** findItem(filters)
 
 **Riferimenti** casi d'uso: Elabora Intervento
 
@@ -82,9 +82,9 @@
 
 **Postcondizioni:**  è stato restiuito in output il codice dell'item se presente
               
-## C07: aggiungiItem
+## C07: addItem
 
-**Operazione** aggiungiItem(codiceItem,quantita)
+**Operazione** addItem(itemId,quantity)
 
 **Riferimenti** casi d'uso: Elabora Intervento
 
@@ -101,9 +101,9 @@
               * viene aggiornato l'attributo i.ammontare 
               * viene aggiornata la quantità  in magazzino di item relativi a codiceItem (attributo modificato)
 
-## C08: ricercaIntervento
+## C08: findJobs
 
-**Operazione** ricercaIntervento(filtriRicerca)
+**Operazione** findJobs(filters)
 
 **Riferimenti** casi d'uso: Elabora Intervento
 
@@ -111,9 +111,9 @@
 
 **Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
 
-## C09: fineIntervento
+## C09: closeJob
 
-**Operazione** fineIntervento()
+**Operazione** closeJob(jobId)
 
 **Riferimenti** casi d'uso: Elabora Intervento
 
