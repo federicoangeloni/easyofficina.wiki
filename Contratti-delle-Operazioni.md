@@ -55,9 +55,9 @@
               * L'Istanza  c di Cliente è stata creata (creazione di istanza)
 
                      
-## C05:newVehicle
+## C05:addVehicle
 
-**Operazione** newVehichle(ownerId)
+**Operazione** addVehichle(Vehicle Data)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
