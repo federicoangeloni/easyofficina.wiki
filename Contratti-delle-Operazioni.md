@@ -15,9 +15,9 @@
                 qualora i filtri di ricerca siano meno restrittivi
 
 
-## C02: searchVehicle
+## C02: getOwnerVehicle(customerid)
 
-**Operazione** searchVehicle(filters)
+**Operazione** getOwnerVehicle(customerid)
 
 **Riferimenti** casi d'uso: AvviaIntervento
 
@@ -25,9 +25,7 @@
 
 **Postcondizioni:**  
  
-              * è stato restiuito in output il codice del veicolo se presente oppure una lista di veicoli             
-                qualora i filtri di ricerca siano meno restrittivi
-
+              * viene restituita la lista dei veicoli appartenenti al cliente avente codice pari a "customerid"
 
 ## C03: newJob
 
