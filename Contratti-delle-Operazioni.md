@@ -1,7 +1,6 @@
-# CASO D'USO AVVIA_INTERVENTO
+# **UC1 - AVVIA_INTERVENTO**
 
-
-## C01: searchCustomers
+## _C01: searchCustomers_
 
 **Operazione** searchCustomers(filters)
 
@@ -15,7 +14,7 @@
                 qualora i filtri di ricerca siano meno restrittivi
 
 
-## C02: getOwnerVehicle(customerid)
+## _C02: getOwnerVehicle(customerid)_
 
 **Operazione** getOwnerVehicle(customerid)
 
@@ -27,7 +26,7 @@
  
               * viene restituita la lista dei veicoli appartenenti al cliente avente codice pari a "customerid"
 
-## C03: newJob
+## _C03: newJob_
 
 **Operazione** newJob(vehicleId)
 
@@ -42,7 +41,7 @@
               * Gli attributi di i sono stati inizializzati (modifica di attributi)
    
              
-## C04:addCustomer
+## _C04:addCustomer_
 
 **Operazione** addCustomer(Customer Data)
 
@@ -55,7 +54,7 @@
               * L'Istanza  c di Cliente è stata creata (creazione di istanza)
 
                      
-## C05:addVehicle
+## _C05:addVehicle_
 
 **Operazione** addVehichle(Vehicle Data)
 
@@ -67,51 +66,81 @@
 
               * L'Istanza  v di Veicolo è stata creata (creazione di istanza)
     
-p. # CASO D'USO ELABORA_INTERVENTO
 
-#**DA VEDERE DOPO**
+# **UC2 - ELABORA_INTERVENTO**
 
-        
-## C06: findItem
 
-**Operazione** findItem(filters)
+## _C06: searchJobs_
 
-**Riferimenti** casi d'uso: Elabora Intervento
+**Operazione** searchJobs(filters)
 
-**Precondizioni** nessuna
+**Riferimenti** casi d'uso: ElaboraIntervento
 
-**Postcondizioni:**  è stato restiuito in output il codice dell'item se presente
-              
-## C07: addItem
+**Precondizioni** l'utente deve essere loggato nel sistema
 
-**Operazione** addItem(itemId,quantity)
+**Postcondizioni:**  
+ 
+              * è stato restiuito in output il codice dell'intervento, se presente, oppure una lista di interventi             
+                qualora i filtri di ricerca siano meno restrittivi
 
-**Riferimenti** casi d'uso: Elabora Intervento
 
-**Precondizioni** 
+## _C07: searchSpareParts_
 
-              * E' stato inizializzato un nuovo intervento 
-              * Si è in possesso di un codiceItem ottenuto tramite ricerca 
+**Operazione** searchSpareParts(filters)
 
-**Postcondizioni:**
-           
-              * Un istanza ri di rigaIntervento è stata creata (creazione di istanza)
-              * L'istanza ri è stata associata all'Intervento corrente (associazione formata)
-              * ri.quantita è diventata quantita (attributo modificato)
-              * viene aggiornato l'attributo i.ammontare 
-              * viene aggiornata la quantità  in magazzino di item relativi a codiceItem (attributo modificato)
+**Riferimenti** casi d'uso: ElaboraIntervento
 
-## C08: findJobs
+**Precondizioni** l'utente deve essere loggato nel sistema
 
-**Operazione** findJobs(filters)
+**Postcondizioni:**  
+ 
+              * è stato restituito in output il codice del pezzo di ricambio, se presente, oppure una lista di pezzi             
+                di ricambio qualora i filtri di ricerca siano meno restrittivi
 
-**Riferimenti** casi d'uso: Elabora Intervento
 
-**Precondizioni** nessuna 
+## _C08: selectSpareParts_
 
-**Postcondizioni:**  è stato restiuito in output il codice dell'intervento se presente
+**Operazione** selectSpareParts(sparePartId, quantity)
 
-## C09: closeJob
+**Riferimenti** casi d'uso: ElaboraIntervento
+
+**Precondizioni** l'utente deve essere loggato nel sistema
+
+**Postcondizioni:**  
+ 
+              * è stato aggiunto il pezzo di ricambio selezionato all'intervento in lavorazione.               
+              * è stata aggiornata la disponibilità del relativo pezzo di ricambio in magazzino   
+                
+
+
+## _C09: searchService_
+
+**Operazione** searchService(filters)
+
+**Riferimenti** casi d'uso: ElaboraIntervento
+
+**Precondizioni** l'utente deve essere loggato nel sistema
+
+**Postcondizioni:**  
+ 
+              * è stato restituito in output il codice del servizio, se presente, oppure una lista di servizi             
+                qualora i filtri di ricerca siano meno restrittivi
+
+
+## _C10: selectService_
+
+**Operazione** selectService(serviceId, quantity)
+
+**Riferimenti** casi d'uso: ElaboraIntervento
+
+**Precondizioni** l'utente deve essere loggato nel sistema
+
+**Postcondizioni:**  
+ 
+              * è stato aggiunto il servizio selezionato all'intervento in lavorazione     
+                
+
+## _C11: closeJob_
 
 **Operazione** closeJob(jobId)
 
@@ -124,25 +153,5 @@ p. # CASO D'USO ELABORA_INTERVENTO
 
 **Postcondizioni:**  
 
-                * l'attributo i.completato è diventato true
-
-
-## C10: makePayment
-
-**Operazione** makePayment(jobId)
-
-**Riferimenti** casi d'uso: Gestione Pagamento
-
-**Precondizioni** 
-           
-               * Si è in possesso di un codiceIntervento ottenuto tramite ricerca 
-               * l'istanza i di intervento avente codiceIntervento=i.codiceIntervento risulta completata
-               
-**Postcondizioni:**  
-
-               * E' stata creata un istanza p di pagamento (creazione di istanza)
-               * L'istanza p è stata associata all'intervento corrente (associazione formata)
-               * Gli attributi di p sono stati inizializzati (modifica di attributi)
-               * l'attributo i.codicePagamento viene sostituito da p.codicePagamento (modifica attributi) 
-
+                * l'attributo i.completed è diventato TRUE
 
