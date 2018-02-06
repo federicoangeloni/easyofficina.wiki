@@ -67,6 +67,8 @@
 
               * L'Istanza  v di Veicolo è stata creata (creazione di istanza)
     
+p. # CASO D'USO ELABORA_INTERVENTO
+
 #**DA VEDERE DOPO**
 
         
@@ -143,18 +145,4 @@
                * Gli attributi di p sono stati inizializzati (modifica di attributi)
                * l'attributo i.codicePagamento viene sostituito da p.codicePagamento (modifica attributi) 
 
-# CASO D'USO ELABORA_INTERVENTO
 
-
-## C01: searchCustomers
-
-**Operazione** searchCustomers(filters)
-
-**Riferimenti** casi d'uso: AvviaIntervento
-
-**Precondizioni** l'utente deve essere loggato nel sistema
-
-**Postcondizioni:**  
- 
-              * è stato restiuito in output il codice del cliente se presente oppure una lista di clienti             
-                qualora i filtri di ricerca siano meno restrittivi
