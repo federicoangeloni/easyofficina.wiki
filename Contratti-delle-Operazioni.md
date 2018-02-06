@@ -142,3 +142,19 @@
                * L'istanza p è stata associata all'intervento corrente (associazione formata)
                * Gli attributi di p sono stati inizializzati (modifica di attributi)
                * l'attributo i.codicePagamento viene sostituito da p.codicePagamento (modifica attributi) 
+
+# CASO D'USO ELABORA_INTERVENTO
+
+
+## C01: searchCustomers
+
+**Operazione** searchCustomers(filters)
+
+**Riferimenti** casi d'uso: AvviaIntervento
+
+**Precondizioni** l'utente deve essere loggato nel sistema
+
+**Postcondizioni:**  
+ 
+              * è stato restiuito in output il codice del cliente se presente oppure una lista di clienti             
+                qualora i filtri di ricerca siano meno restrittivi
